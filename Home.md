@@ -70,3 +70,6 @@ Fluxos alternativos do enunciado (não fazem parte do caminho feliz, mas podem s
 FA1 — código de SMS inválido (relacionado às Telas 1–2)
 FA2 — quantidade de refeições acima do limite do plano (relacionado às Telas 5–7)
 FA3 — pagamento não autorizado (relacionado à Tela 10)
+
+
+Vídeo do youtube: https://youtu.be/7KZBlNmrG6A
