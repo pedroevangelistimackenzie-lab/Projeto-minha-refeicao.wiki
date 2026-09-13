@@ -20,12 +20,14 @@ Abaixo está a navegação do caminho feliz (fluxo principal, passos 1–32 do e
 3. Planos de assinatura
 
 (Passos 5–6) O sistema mostra os planos (quantidade de refeições, periodicidade, valor); o assinante escolhe um e confirma. ➜ Toca em "Confirmar plano" → vai para a Tela 4.
-<img width="720" height="405" alt="Slide5" src="https://github.com/user-attachments/assets/b1d06b6a-8318-473f-b789-bfe218f16037" />
+<img width="720" height="405" alt="Slide5" src="https://github.com/user-attachments/assets/30faac5c-5e4b-4f3e-b3da-ab934725576c" />
+
 
 4. Preferências alimentares
 
 (Passos 7–9) O assinante informa preferências (tradicional, vegetariana, sem lactose), armazenadas pelo sistema. ➜ Toca em "Salvar preferências" → vai para a Tela 5.
-<img width="720" height="405" alt="Slide6" src="https://github.com/user-attachments/assets/851c9a06-0282-49da-8dae-bfdaf3ec049d" />
+<img width="720" height="405" alt="Slide6" src="https://github.com/user-attachments/assets/8dec1f7b-fd22-432f-b885-8ffc5950160e" />
+
 
 5. Cardápio — Pratos principais
 
