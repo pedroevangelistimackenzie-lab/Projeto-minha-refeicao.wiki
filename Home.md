@@ -20,7 +20,8 @@ Abaixo está a navegação do caminho feliz (fluxo principal, passos 1–32 do e
 3. Planos de assinatura
 
 (Passos 5–6) O sistema mostra os planos (quantidade de refeições, periodicidade, valor); o assinante escolhe um e confirma. ➜ Toca em "Confirmar plano" → vai para a Tela 4.
-<img width="720" height="405" alt="Slide5" src="https://github.com/user-attachments/assets/30faac5c-5e4b-4f3e-b3da-ab934725576c" />
+<img width="720" height="405" alt="Slide5" src="https://github.com/user-attachments/assets/6736d4da-feb4-4ae1-9c57-1f274bf1fade" />
+
 
 
 4. Preferências alimentares
