@@ -1,10 +1,12 @@
 <html><head></head><body><h1>Minha Refeição — Modelo de Domínio (Diagrama de Classes)</h1>
 <p><strong>Cenário de uso:</strong> Assinar Plano de Refeições
 <strong>Método aplicado:</strong> Roteiro "Método de Construção de Diagrama de Classes de Domínio" (Material de Apoio — Semana 08)</p>
-<p>Este documento registra as etapas do método aplicadas ao cenário do enunciado (identificação de classes, atributos e associações) e o diagrama final. Publique a imagem do diagrama logo abaixo do título "Diagrama de Classes" e o restante como texto de apoio, na mesma página ou em seção separada da Wiki.</p>
+<p>Este documento registra as etapas do método aplicadas ao cenário do enunciado (identificação de classes, atributos e associações) e o diagrama final.</p>
 <hr>
 <h2>1. Diagrama de Classes de Domínio</h2>
-<p><em>(Insira aqui a imagem <code>diagrama_classes_dominio.png</code>)</em></p>
+<p><em>(
+<img width="5417" height="3940" alt="diagrama_classes_dominio" src="https://github.com/user-attachments/assets/518b27e2-5fc0-4317-b6c0-b41b22779d1f" />
+<code>diagrama_classes_dominio.png</code>)</em></p>
 <hr>
 <h2>2. Dicionário de Classes</h2>
 
